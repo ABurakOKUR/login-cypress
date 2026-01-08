@@ -1,4 +1,5 @@
-describe("Login Form - E2E", () => {
+describe("Login Form - Cypress E2E Tests", () => {
+
   beforeEach(() => {
     cy.visit("http://localhost:5173/");
   });
